@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Image Gallery</h1>
+
+            <div class="controls">
+                <div class="search-wrapper">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Search images...">
+                </div>
+
+                <div class="filter-buttons" id="categoryClient">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="nature">Nature</button>
+                    <button class="filter-btn" data-filter="technology">Tech</button>
+                    <button class="filter-btn" data-filter="architecture">Architecture</button>
+                    <button class="filter-btn" data-filter="travel">Travel</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Javascript will populate this -->
+            </div>
+            <div id="noResults" class="hidden">
+                <p>No images found matching your criteria.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-btn" id="lightboxClose">&times;</span>
+            <button class="nav-btn prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="lightbox-image-wrapper">
+                <img src="" alt="" id="lightboxImg">
+                <div class="lightbox-info">
+                    <h3 id="lightboxTitle">Image Title</h3>
+                    <p id="lightboxCategory">Category</p>
+                </div>
+            </div>
+            <button class="nav-btn next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Visionary Gallery. Built with Passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
